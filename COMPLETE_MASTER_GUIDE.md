@@ -12,3 +12,4 @@
 - *Persona 4 Golden*, *Uncharted: Golden Abyss*, *Gravity Rush*, *Tearaway*, *Killzone: Mercenary*, *Soul Sacrifice Delta*, *Odin Sphere Leifthrasir*, *Dragon's Crown*, *Muramasa Rebirth*, *Ys VIII: Lacrimosa of DANA*, *Trails of Cold Steel I & II*, *Final Fantasy X / X-2 HD*, *Metal Gear Solid HD Collection*, *WipEout 2048*, *Severed*, *Salt and Sanctuary*.
 
 
+
