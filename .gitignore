@@ -1,0 +1,9 @@
+﻿*.vpk
+*.iso
+*.cso
+*.pbp
+*.bin
+*.sav
+*.7z
+*.zip
+__pycache__/

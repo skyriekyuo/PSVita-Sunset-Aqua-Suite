@@ -1,0 +1,8 @@
+*KERNEL
+ux0:tai/storagemgr.skprx
+ux0:tai/nonpdrm.skprx
+ux0:tai/0syscall6.skprx
+*main
+ux0:tai/henkaku.suprx
+ux0:tai/shellbat.suprx
+ux0:tai/pngshot.suprx
