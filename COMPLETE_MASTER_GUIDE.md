@@ -10,3 +10,4 @@
 - **Adrenaline:** Launches the full native PSP XMB (`ux0:pspemu/ISO/`) with custom bilinear/LCD3x screen filters.
 ## 3. Best-Only PS Vita Catalog (Supply Your Own Legal Dumps)
 - *Persona 4 Golden*, *Uncharted: Golden Abyss*, *Gravity Rush*, *Tearaway*, *Killzone: Mercenary*, *Soul Sacrifice Delta*, *Odin Sphere Leifthrasir*, *Dragon's Crown*, *Muramasa Rebirth*, *Ys VIII: Lacrimosa of DANA*, *Trails of Cold Steel I & II*, *Final Fantasy X / X-2 HD*, *Metal Gear Solid HD Collection*, *WipEout 2048*, *Severed*, *Salt and Sanctuary*.
+
