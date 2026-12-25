@@ -11,3 +11,6 @@ One-click PowerShell & Python automation suite for **HENkaku Ensō 3.65**, **YAM
 
 ## Disclaimer
 Contains zero copyrighted ROMs, VPKs, ISOs, or keys.
+
+## Complete Step-by-Step Guide, Cheats & Best-Only Games
+Read **[COMPLETE_MASTER_GUIDE.md](COMPLETE_MASTER_GUIDE.md)** for dummy-proof setup steps, cheat plugins, overclocking tips, and curated best-only game lists.
