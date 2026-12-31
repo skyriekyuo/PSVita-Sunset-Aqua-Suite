@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<theme format-ver="00.99" package="0">
+  <HomeProperty>
+    <m_bgParam><BackgroundParam><m_imageFilePath>bg.png</m_imageFilePath><m_waveType>11</m_waveType></BackgroundParam></m_bgParam>
+  </HomeProperty>
+  <InfomationProperty>
+    <m_title><m_default>AquaBlue Triforce 3D</m_default></m_title>
+    <m_provider><m_default>skyriekyuo</m_default></m_provider>
+  </InfomationProperty>
+</theme>
